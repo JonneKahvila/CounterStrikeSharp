@@ -1,3 +1,12 @@
+## What's Changed in v1.0.357
+* allow publish ([1c4b2f0](https://github.com/roflmuffin/CounterStrikeSharp/commit/1c4b2f0cde9bda1d639dedd0f8a3edd30f48b282))
+* Merge pull request #1 from JonneKahvila/chore/update-1.41.3.0 ([5d3050a](https://github.com/roflmuffin/CounterStrikeSharp/commit/5d3050a3816f79426760b201347d6b3be2f57286))
+* test: add some basic offset tests ([7837a9c](https://github.com/roflmuffin/CounterStrikeSharp/commit/7837a9cedd549e060804e3e2d00e8b8f3cc78bec))
+* fix: re-add playerpawn offset ([575b616](https://github.com/roflmuffin/CounterStrikeSharp/commit/575b616ff23bd93d791b81a469114fd2e410a865))
+* fix: update LegacyGameEventListener signature for windows ([3eab3cf](https://github.com/roflmuffin/CounterStrikeSharp/commit/3eab3cfe828868ad2c46722f10a4b7d91a0fd455))
+* fix: bump sdk & update gamedata ([12eb74a](https://github.com/roflmuffin/CounterStrikeSharp/commit/12eb74a727996adafca5742498854481a586b175))
+* fix(schema): update schema for 1.41.3.0 ([f9617b9](https://github.com/roflmuffin/CounterStrikeSharp/commit/f9617b9a7e52d30d5c5c4433aa8c7ce0e3ad7e16))
+
 ## What's Changed in v1.0.356
 * feat: adds configurable limit to `NextFrame` tasks allowed to execute per frame ([925fec0](https://github.com/roflmuffin/CounterStrikeSharp/commit/925fec04801fc09ce294051055b761069fcb733f))
 * chore(deps): bump libraries/hl2sdk-cs2 from `6e735c1` to `aba345d` by [@dependabot[bot]](https://github.com/dependabot[bot]) in [#1170](https://github.com/roflmuffin/CounterStrikeSharp/pull/1170) ([2eea759](https://github.com/roflmuffin/CounterStrikeSharp/commit/2eea759a2c8cc61bd2679157b78a6e4fb1f51a0e))
